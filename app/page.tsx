@@ -21,7 +21,7 @@ const personSchema = {
       givenName: 'Dimas',
       familyName: 'Tegar Asmoro',
       jobTitle: 'Chief Technology Officer',
-      description: 'Senior technology leader, lecturer, and author based in Indonesia. Works on digital platforms, engineering organizations, and applied AI.',
+      description: 'Senior technology leader, lecturer, author, and doctoral candidate in Informatics based in Indonesia. Works on digital platforms, engineering organizations, and applied AI.',
       url: 'https://www.dimas-prasetyo.com',
       image: 'https://www.dimas-prasetyo.com/images/og-image.jpg',
       nationality: { '@type': 'Country', name: 'Indonesia' },
@@ -33,12 +33,23 @@ const personSchema = {
       alumniOf: [
         {
           '@type': 'CollegeOrUniversity',
+          name: 'Universitas Ahmad Dahlan',
+        },
+        {
+          '@type': 'CollegeOrUniversity',
           name: 'Universitas Bunda Mulia',
           url: 'https://www.ubm.ac.id',
         },
         { '@type': 'CollegeOrUniversity', name: 'STMIK Swadharma' },
       ],
       hasCredential: [
+        {
+          '@type': 'EducationalOccupationalCredential',
+          credentialCategory: 'degree',
+          educationalLevel: 'Doctoral Degree',
+          name: 'Doctor of Informatics (S3) — In Progress',
+          recognizedBy: { '@type': 'CollegeOrUniversity', name: 'Universitas Ahmad Dahlan' },
+        },
         {
           '@type': 'EducationalOccupationalCredential',
           credentialCategory: 'degree',
@@ -76,6 +87,7 @@ const personSchema = {
         'https://orcid.org/0009-0005-0427-5735',
         'https://www.linkedin.com/in/dimasprasetyotegar',
         'https://instagram.com/dimasboim',
+        'https://sinta.kemdiktisaintek.go.id/authors/scopusanalysis/6705952#!',
       ],
     },
     {
@@ -172,10 +184,16 @@ const skillIcon = (title: string) => {
 
 const experience = [
   {
-    period: 'Dec 2022 – Present',
-    role: 'Chief Technology Officer',
-    org: 'PadiUMKM — PT Telkom Indonesia (Tribe SMB), Jakarta',
-    desc: 'Progressed from Head of Engineering (2022–2023) to VP Engineering (2024) to CTO in three years. Accountable for the full engineering organization, architecture, delivery, security, and technology roadmap of Telkom’s B2B marketplace serving Indonesian MSMEs and state-enterprise procurement. Leads the applied-AI agenda (LLM → SQL → BigQuery conversational analytics), zero-downtime microservices modernization, and information security governance.',
+    period: '2024 – Present',
+    role: 'Chief Technology Officer (CTO)',
+    org: 'PadiUMKM — PT Telkom Indonesia, Jakarta',
+    desc: 'Leads overall technology vision, platform reliability, data & AI strategy, and cross-functional engineering governance for Indonesia’s B2B MSME digital ecosystem. Accountable for the full engineering organization, architecture, delivery, security, and technology roadmap of Telkom’s B2B marketplace serving Indonesian MSMEs and state-enterprise procurement. Leads the applied-AI agenda (LLM → SQL → BigQuery conversational analytics), zero-downtime microservices modernization, and information security governance.',
+  },
+  {
+    period: '2022 – 2024',
+    role: 'VP of Engineering / Head of Engineering',
+    org: 'PadiUMKM — PT Telkom Indonesia, Jakarta',
+    desc: 'Scaled engineering squads, standardized CI/CD and quality pipelines, and modernized cloud infrastructure to support rapid transaction and user growth — establishing contract-first API design and automated regression coverage as the engineering organization grew.',
   },
   {
     period: 'Nov 2022 – Dec 2022',
@@ -233,8 +251,8 @@ const books = [
 
 const highlights = [
   {
-    title: 'Head of Engineering → VP → CTO',
-    desc: 'Promoted through three roles in three years at PadiUMKM, now accountable for engineering, architecture, information security, and platform strategy of a national MSME marketplace inside Indonesia’s largest telecommunications group.',
+    title: 'VP of Engineering → Chief Technology Officer',
+    desc: 'Scaled engineering squads and modernized cloud infrastructure as VP of Engineering / Head of Engineering (2022–2024) at PadiUMKM, then promoted to CTO in 2024 — now accountable for engineering, architecture, information security, and platform strategy of a national MSME marketplace inside Indonesia’s largest telecommunications group.',
   },
   {
     title: 'Applied AI in daily operations',
@@ -270,17 +288,18 @@ export default function HomePage() {
       <motion.section className="hero" variants={fadeUp}>
         <motion.div className="hero-copy" variants={stagger}>
           <motion.p className="eyebrow" variants={card}>
-            Chief Technology Officer · VP Engineering · Head of IT &amp; Product
+            Chief Technology Officer, PadiUMKM · Doctoral Candidate in Informatics
           </motion.p>
           <motion.h1 variants={card}>
             Dimas Prasetyo Tegar Asmoro
           </motion.h1>
           <motion.p className="intro" variants={card}>
-            Technology executive with two decades in software engineering and more than a decade
-            leading technology and product functions at C-level. Currently CTO of PadiUMKM, PT Telkom
-            Indonesia&rsquo;s national B2B marketplace for the MSME ecosystem — hands-on enough to review
-            architecture and code, senior enough to own budget, vendor strategy, org design, and the
-            board conversation.
+            Technology executive, software architect, and informatics researcher with nearly two
+            decades of experience leading digital platforms and engineering organizations across
+            Indonesia. Currently CTO of PadiUMKM, PT Telkom Indonesia&rsquo;s national B2B
+            marketplace for the MSME ecosystem, directing platform architecture, engineering
+            governance, and applied AI initiatives that empower micro, small, and medium enterprises
+            nationwide — guided by one principle: systems over heroes.
           </motion.p>
           <motion.div className="hero-actions" variants={stagger}>
             <motion.a className="button" href="mailto:dimasboim@gmail.com" variants={card} whileHover={{ y: -2 }} whileTap={{ scale: 0.97 }}>
@@ -399,7 +418,7 @@ export default function HomePage() {
           slides={[
             {
               image: '/images/image-2.jpg',
-              badge: 'Dec 2022 – Present',
+              badge: '2022 – Present',
               title: 'CTO, PadiUMKM — PT Telkom Indonesia',
               description: 'Leading engineering, architecture, and platform strategy for Indonesia’s national MSME marketplace.',
             },
@@ -477,8 +496,8 @@ export default function HomePage() {
         </div>
         <motion.div className="feature-grid" variants={stagger}>
           <motion.article className="feature-card" variants={card} whileHover={{ y: -4 }}>
-            <h3>Lecturer (Lektor), 2007 – present</h3>
-            <p>ITB Swadharma (2007–2020) and STMIK Jayakarta (2021–present). Teaching software development and computer science to undergraduate cohorts.</p>
+            <h3>Lecturer (Lektor) &amp; Journal Editor, 2007 – present</h3>
+            <p>ITB Swadharma (2007–2020) and STMIK Jayakarta (2021–present). Teaches computer science and information systems (SINTA ID: 6705952), and serves as Editor for Jurnal Manajemen Informatika Jayakarta.</p>
           </motion.article>
           <motion.article className="feature-card" variants={card} whileHover={{ y: -4 }}>
             <h3>Advisory</h3>
@@ -533,9 +552,13 @@ export default function HomePage() {
       <motion.section id="education" className="section features" variants={fadeUp} viewport={{ once: true, amount: 0.2 }}>
         <div className="section-intro">
           <p className="section-label">Education</p>
-          <h2>Cum laude, Best Graduate — both degrees.</h2>
+          <h2>Pursuing a doctorate, with both prior degrees cum laude and Best Graduate.</h2>
         </div>
         <motion.div className="feature-grid" variants={stagger}>
+          <motion.article className="feature-card" variants={card} whileHover={{ y: -4 }}>
+            <h3>Doctor of Informatics (S3) — In Progress</h3>
+            <p>Universitas Ahmad Dahlan. Focus on applied software engineering and verifiable system governance.</p>
+          </motion.article>
           <motion.article className="feature-card" variants={card} whileHover={{ y: -4 }}>
             <h3>M.Kom. — Magister Ilmu Komputer</h3>
             <p>Universitas Bunda Mulia, 2009–2012. Specialization in software development and e-commerce. Cum laude, GPA 3.73/4.00. Best Graduate, 2012.</p>
@@ -581,6 +604,9 @@ export default function HomePage() {
             </a>
             <a className="social-link" href="https://instagram.com/dimasboim" target="_blank" rel="noopener noreferrer">
               <Camera size={16} /> @dimasboim
+            </a>
+            <a className="social-link" href="https://sinta.kemdiktisaintek.go.id/authors/scopusanalysis/6705952#!" target="_blank" rel="noopener noreferrer">
+              <GraduationCap size={16} /> SINTA
             </a>
           </motion.div>
         </motion.div>

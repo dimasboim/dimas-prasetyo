@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     default: 'Dimas Prasetyo Tegar Asmoro | Chief Technology Officer',
     template: '%s | Dimas Prasetyo',
   },
-  description: 'Technology executive with two decades in software engineering, currently CTO of PadiUMKM (PT Telkom Indonesia). Track record across telco/MSME, healthtech, agritech, and venture-backed marketplaces.',
+  description: 'Technology executive and doctoral candidate in Informatics, with nearly two decades in software engineering — currently CTO of PadiUMKM (PT Telkom Indonesia). Track record across telco/MSME, healthtech, agritech, and venture-backed marketplaces.',
   alternates: {
     canonical: '/',
   },
-  keywords: ['Dimas Prasetyo', 'CTO', 'Chief Technology Officer', 'VP Engineering', 'Technology Leader', 'PadiUMKM', 'Telkom Indonesia', 'Jakarta', 'Indonesia', 'Technology Executive'],
+  keywords: ['Dimas Prasetyo', 'CTO', 'Chief Technology Officer', 'VP Engineering', 'Technology Leader', 'PadiUMKM', 'Telkom Indonesia', 'Jakarta', 'Indonesia', 'Technology Executive', 'Doctoral Candidate Informatics', 'Universitas Ahmad Dahlan'],
   authors: [{ name: 'Dimas Prasetyo Tegar Asmoro' }],
   creator: 'Dimas Prasetyo Tegar Asmoro',
   publisher: 'Dimas Prasetyo Tegar Asmoro',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.dimas-prasetyo.com',
     title: 'Dimas Prasetyo Tegar Asmoro | Chief Technology Officer',
-    description: 'Technology executive with two decades in software engineering, currently CTO of PadiUMKM (PT Telkom Indonesia).',
+    description: 'Technology executive and doctoral candidate in Informatics, with nearly two decades in software engineering — currently CTO of PadiUMKM (PT Telkom Indonesia).',
     siteName: 'Dimas Prasetyo',
     images: [
       {
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     site: '@dimasprasetyo',
     creator: '@dimasprasetyo',
     title: 'Dimas Prasetyo Tegar Asmoro | Chief Technology Officer',
-    description: 'Technology executive with two decades in software engineering, currently CTO of PadiUMKM (PT Telkom Indonesia).',
+    description: 'Technology executive and doctoral candidate in Informatics, with nearly two decades in software engineering — currently CTO of PadiUMKM (PT Telkom Indonesia).',
     images: ['/images/og-image.jpg'],
   },
   verification: {
@@ -78,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="footer-social">
               <a href="https://instagram.com/dimasboim" target="_blank" rel="noopener noreferrer">Instagram</a>
               <a href="https://www.linkedin.com/in/dimasprasetyotegar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://sinta.kemdiktisaintek.go.id/authors/scopusanalysis/6705952#!" target="_blank" rel="noopener noreferrer">SINTA</a>
             </div>
             <div className="footer-meta">© {new Date().getFullYear()} Dimas Prasetyo</div>
           </div>

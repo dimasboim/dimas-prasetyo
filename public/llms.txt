@@ -1,19 +1,23 @@
 # Dimas Prasetyo Tegar Asmoro
 
-> Chief Technology Officer, VP Engineering, and Head of IT & Product. Technology executive with two decades in software engineering, currently CTO of PadiUMKM (PT Telkom Indonesia). Author and lecturer based in Jakarta, Indonesia.
+> Chief Technology Officer at PadiUMKM (PT Telkom Indonesia) and Doctoral Candidate in Informatics. Technology executive with nearly two decades in software engineering. Author, lecturer, and journal editor based in Jakarta, Indonesia.
 
-Dimas Prasetyo Tegar Asmoro is a technology executive with two decades in software
-engineering and more than a decade leading technology and product functions at
-C-level. He progressed from Head of Engineering to VP Engineering to CTO at
-PadiUMKM, PT Telkom Indonesia's national B2B marketplace for the MSME ecosystem,
-in three years. His track record spans state-owned enterprise, pharmaceutical and
-healthtech (Kalbe Group), agritech, and venture-backed marketplaces.
+Dimas Prasetyo Tegar Asmoro is a technology executive, software architect, and
+informatics researcher with nearly two decades of experience leading digital
+platforms and engineering organizations across Indonesia. He served as VP of
+Engineering / Head of Engineering at PadiUMKM, PT Telkom Indonesia's national
+B2B marketplace for the MSME ecosystem, from 2022–2024, and was promoted to
+Chief Technology Officer in 2024. His track record spans state-owned
+enterprise, pharmaceutical and healthtech (Kalbe Group), agritech, and
+venture-backed marketplaces.
 
 ## Key facts
 
-- Current role: Chief Technology Officer, PadiUMKM — PT Telkom Indonesia (Tribe SMB), Dec 2022–present
+- Current role: Chief Technology Officer, PadiUMKM — PT Telkom Indonesia, 2024–present (VP of Engineering / Head of Engineering, 2022–2024)
+- Doctoral Candidate (In Progress): Doctor of Informatics (S3), Universitas Ahmad Dahlan — applied software engineering and verifiable system governance
 - Education: M.Kom. (Magister Ilmu Komputer), Universitas Bunda Mulia, cum laude, Best Graduate 2012; S.Kom. (Sarjana Komputer), STMIK Swadharma, cum laude, Best Graduate 2007
-- Lecturer (Lektor) since 2007 — ITB Swadharma (2007–2020), STMIK Jayakarta (2021–present)
+- Lecturer (Lektor) & Journal Editor since 2007 — ITB Swadharma (2007–2020), STMIK Jayakarta (2021–present); Editor for Jurnal Manajemen Informatika Jayakarta
+- SINTA ID: 6705952 (https://sinta.kemdiktisaintek.go.id/authors/scopusanalysis/6705952#!)
 - Author of two books:
   - "Integrasi Node.js dan Kotlin untuk Aplikasi Point of Sales Sederhana" (ISBN 978-634-307-173-0)
   - "Machine Learning & Artificial Intelligence: Memahami Bagaimana Mesin Belajar dan Memanfaatkan Pembelajaran Mesin serta AI dalam Pekerjaan Sehari-hari" (ISBN 978-634-307-209-6 print, 978-634-307-210-2 PDF)
@@ -22,9 +26,10 @@ healthtech (Kalbe Group), agritech, and venture-backed marketplaces.
 ## Pages
 
 - [Homepage](https://www.dimas-prasetyo.com/): Full profile — leadership signature, career highlights, professional experience, skills, publications, education, and contact information
-- [CV](https://www.dimas-prasetyo.com/cv): Downloadable executive CV (PDF)
+- [Executive Bio / CV](https://www.dimas-prasetyo.com/cv): Downloadable executive biography (PDF)
 
 ## Contact
 
 - Email: dimasboim@gmail.com
 - LinkedIn: https://www.linkedin.com/in/dimasprasetyotegar
+- SINTA: https://sinta.kemdiktisaintek.go.id/authors/scopusanalysis/6705952#!
